@@ -1,253 +1,163 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>Matei Gabriel Cosa</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-		
-		<!-- Favicon -->
-		<link rel="icon" type="image/x-icon" href="/favicon.ico">
-		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Matei Gabriel Cosa – AI Engineer and Researcher</title>
+	<meta name="description" content="Matei Gabriel Cosa is an AI Engineer at UBS in Zürich, working on the evaluation of AI systems, with research in learning-augmented algorithms and deep learning.">
+	<link rel="canonical" href="https://mateicosa.github.io/">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Matei Gabriel Cosa">
+	<meta property="og:description" content="AI Engineer at UBS in Zürich. Evaluation of AI systems, learning-augmented algorithms and deep learning.">
+	<meta property="og:url" content="https://mateicosa.github.io/">
+	<meta property="og:image" content="https://mateicosa.github.io/images/site/portrait.jpg">
+	<link rel="icon" href="favicon.ico">
+	<link rel="apple-touch-icon" href="apple-touch-icon.png">
+	<script>
+		// Apply a saved theme before the page paints
+		try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+	</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
+	<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
 
-		<!-- Theme Toggle Button -->
-		<button id="theme-toggle" style="position: fixed; top: 1em; right: 1em; z-index: 10001; background: #23272a; color: #fff; border: none; border-radius: 2em; padding: 0.5em 1.2em; font-size: 1.5em; cursor: pointer; width: 2.5em; height: 2.5em; display: flex; align-items: center; justify-content: center;">🌙</button>
-		
-		<!-- Menu Toggle Button -->
-		<button id="menu-toggle" style="position: fixed; top: 1em; right: 4em; z-index: 10001; background: #23272a; color: #fff; border: none; border-radius: 2em; padding: 0.5em 1.2em; font-size: 1.5em; cursor: pointer; width: 2.5em; height: 2.5em; display: flex; align-items: center; justify-content: center;">☰</button>
-		
-		<script>
-		(function() {
-		  const btn = document.getElementById('theme-toggle');
-		  const html = document.documentElement;
-		  const darkEmoji = '🌙';
-		  const lightEmoji = '☀️';
-		  // Check localStorage
-		  if (localStorage.getItem('theme') === 'dark') {
-			html.classList.add('dark-mode');
-			btn.textContent = lightEmoji;
-		  } else if (localStorage.getItem('theme') === 'light') {
-			html.classList.remove('dark-mode');
-			btn.textContent = darkEmoji;
-		  } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-			html.classList.add('dark-mode');
-			btn.textContent = lightEmoji;
-		  }
-		  btn.onclick = function() {
-			if (html.classList.contains('dark-mode')) {
-			  html.classList.remove('dark-mode');
-			  localStorage.setItem('theme', 'light');
-			  btn.textContent = darkEmoji;
-			} else {
-			  html.classList.add('dark-mode');
-			  localStorage.setItem('theme', 'dark');
-			  btn.textContent = lightEmoji;
-			}
-		  };
-		})();
-		</script>
+<nav aria-label="Main">
+	<a href="#research">Research</a>
+	<a href="#experience">Experience</a>
+	<a href="#projects">Projects</a>
+	<button id="theme" type="button" hidden></button>
+</nav>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<main>
+	<section class="hero">
+		<img class="portrait" src="images/site/portrait.jpg" width="640" height="640" alt="Portrait of Matei Gabriel Cosa">
+		<h1>Matei Gabriel Cosa</h1>
+		<div class="intro">
+			<p>I’m an AI Engineer at UBS in Zürich, where I build benchmarks and evaluation frameworks for models, retrieval systems and agents. Before that, I built and evaluated a production multi-agent system at Amazon in Luxembourg.</p>
+			<p>My research covers theoretical ML &amp; optimization algorithms (ICML '25 first author), biologically plausible deep learning and LLM information extraction. I hold an MSc in Artificial Intelligence from Bocconi University, cum laude.</p>
+		</div>
+		<div class="links">
+			<a href="docs/CV_matei_cosa_nov_2026.pdf">CV</a>
+			<a href="mailto:matei.cosa@gmail.com">Email</a>
+			<a href="https://github.com/MateiCosa">GitHub</a>
+			<a href="https://scholar.google.com/citations?user=EYSxbZkAAAAJ&amp;hl=en">Scholar</a>
+			<a href="https://www.linkedin.com/in/mateicosa/">LinkedIn</a>
+		</div>
+	</section>
 
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
+	<section class="section" id="news">
+		<h2>News</h2>
+		<ul class="news">
+			<li><time datetime="2026-09">Sep 2026</time><span>Joined UBS in Zürich as an AI Engineer in the Graduate Talent Program.</span></li>
+			<li><time datetime="2026-07">Jul 2026</time><span>Graduated from the MSc in Artificial Intelligence at Bocconi, 110/110 cum laude.</span></li>
+			<li><time datetime="2026-06">Jun 2026</time><span>Presented my ICML paper as a poster at the ELLIS Reinforcement Learning Summer School in Milan.</span></li>
+			<li><time datetime="2026-06">Jun 2026</time><span>Named a Nova 111 Talent Winner, among the top 10 student talents for Computer Science in Italy.</span></li>
+			<li><time datetime="2025-12">Dec 2025</time><span>Completed my Amazon internship in Luxembourg, receiving full-time offers from Amazon and AWS.</span></li>
+			<li><time datetime="2025-07">Jul 2025</time><span>Presented my paper with Marek Eliáš at ICML in Vancouver.</span></li>
+		</ul>
+	</section>
 
-							<!-- Header -->
-								<header id="header">
-									<ul class="icons" style="font-size: 1.5em;">
-										<li><a href="https://github.com/MateiCosa" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-										<li><a href="https://www.linkedin.com/in/mateicosa/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-										<li><a href="mailto: mateigabriel.cosa@studbocconi.it" class="icon fa-envelope"><span class="label"></span></a></li>
-									</ul>
-								</header>
+	<section class="section" id="research">
+		<h2>Research</h2>
+		<div>
+			<article class="item">
+				<h3><a href="https://proceedings.mlr.press/v267/cosa25a.html">Learning-Augmented Algorithms for MTS with Bandit Access to Multiple Predictors</a></h3>
+				<div class="meta">ICML 2025, first author, with <a href="https://elias.ba30.eu/">Marek Eliáš</a></div>
+				<p>Online algorithms that combine unreliable machine learning predictions when only one can be queried at a time, with essentially tight regret bounds under bandit feedback. <a href="https://arxiv.org/abs/2506.05479">arXiv</a>, <a href="https://github.com/MateiCosa/bandit-mts">code</a></p>
+			</article>
+			<article class="item">
+				<h3>Learning without backpropagation</h3>
+				<div class="meta">With Riccardo Zecchina, Feb 2026 to present</div>
+				<p>A convolutional network with binary units and local learning rules, within 0.5 percentage points of backpropagation through time on CIFAR-10. I also built a distributed JAX pipeline to test it at ImageNet scale.</p>
+			</article>
+			<article class="item">
+				<h3>Criminal networks from court documents</h3>
+				<div class="meta"><a href="https://danieledurante.github.io/web/nemesis.html">NEMESIS ERC Starting Grant</a>, with <a href="https://danieledurante.github.io/web/">Daniele Durante</a>, Mar 2025 to present</div>
+				<p>An LLM pipeline that extracts network structure from judicial documents of 1,000+ pages, with node recall above 0.95 and edge F1 above 0.8 on three expert-annotated cases.</p>
+			</article>
+		</div>
+	</section>
 
-							<!-- Banner -->
-								<section id="banner">
-									<div class="content">
-										<header>
-											<h1 style="font-size: 3em; line-height: 1; white-space: nowrap;">Matei Gabriel Cosa<br />
-											</h1>
-											<p>
-												<i>"Not all those who wander are lost."</i> <br> - J.R.R. Tolkien
-											</pR>
-										</header>
-										<p> 👨🏼‍💻 Software Dev Engineer Intern @ Amazon <br> ✨ Published Author @ ICML 2025 <br> 🎓 AI MSc @ Bocconi <br> 💡 Research Interests: Learning-Augmented Algorithms, Applications of LLMs, Network Science <br> 🙏🏻 Academic Mentors: <a href="https://andcelli.github.io/">Andrea Celli</a>, <a href="https://danieledurante.github.io/web/">Daniele Durante</a>, <a href="https://elias.ba30.eu/">Marek Elias</a>, <a href="https://faculty.unibocconi.eu/omirospapaspiliopoulos/">Omiros Papaspiliopoulos</a>, <a href="https://cs.unibocconi.eu/people/luca-saglietti">Luca Saglietti</a></p>
-										<ul class="icons" style="font-size: 2em;">
-											<li><a href="https://github.com/MateiCosa" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-											<li><a href="https://www.linkedin.com/in/mateicosa/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-											<li><a href="mailto: mateigabriel.cosa@studbocconi.it" class="icon fa-envelope"><span class="label"></span></a></li>
-										</ul>
-										<ul class="actions">
-											<li><a href="#about" class="button big">🚀 Explore my journey</a></li>
-										</ul>
-									</div>
-									<span class="image object">
-										<img src="images/IMG_0995.jpg" alt="" /></img>
-									</span>
-								</section>
+	<section class="section" id="experience">
+		<h2>Experience</h2>
+		<div>
+			<article class="item">
+				<h3>UBS, AI Engineer</h3>
+				<div class="meta">RiskLab AI, Graduate Talent Program, Zürich, Sep 2026 to present</div>
+				<p>Building benchmarks and evaluation frameworks for models, retrieval systems and agents for document intelligence and financial risk analysis, under regulatory and data-privacy constraints.</p>
+			</article>
+			<article class="item">
+				<h3>Amazon, Software Development Engineer Intern</h3>
+				<div class="meta">Transportation Network Optimization, Luxembourg, Jun to Dec 2025</div>
+				<p>Built a multi-agent diagnosis tool that cut investigations of configuration failures in the logistics network from 15+ minutes to about 15 seconds in production.</p>
+			</article>
+		</div>
+	</section>
 
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>
-											<a id="about"></a>
-											About Me
-										</h2>
-									</header>
-									<header class="major">
-										<h3>
-											<a id="about-details"></a>
-											Industry, Research & Extra-Curriculars
-										</h3>
-									</header>
-									<div class="features-vertical">
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/amazon-logo.png" alt="Amazon Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>Software Development Engineer Intern @ Amazon</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ June - December 2025 <br> 🏠 Luxembourg, Luxembourg <br> 💼 Global Transportation Systems - Transportation Network Configuration <br>🤖 Working on agents, MCP, and applications of LLMs to improve developer efficiency <br> 🚚 Contributing to Amazon's services for configuring and optimizing its global transportaion network <br> 💻 AWS, Kotlin, Python <br> Manager: <a href="https://www.linkedin.com/in/sean-swezey-5127a920/">Sean Swezey</a></div>
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/bocconi-logo.png" alt="Bocconi Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>Research Assistant - Machine Learning @ Bocconi</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ June 2024 - May 2025 <br> 🏠 Milan, Italy <br> 💼 <a href="https://cs.unibocconi.eu/">Computing Sciences Department</a>, Bocconi University <br> 🔎 Theory of Machine Learning, Bandits & Online Optimization, Learning-Augmented Algorithms<br> 📰 <a href="https://arxiv.org/abs/2506.05479">Learning-Augmented Algorithms for MTS with Bandit Access to Multiple Predictors</a> @ <a href="https://icml.cc/Conferences/2025">ICML 2025</a> <br> Supervisor: <a href="https://elias.ba30.eu/"> Marek Elias</a></div>
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/bocconi-logo.png" alt="Bocconi Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>Research Assistant - Data Science @ Bocconi</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ January - May 2025 <br> 🏠 Milan, Italy <br> 💼 <a href="https://danieledurante.github.io/web/nemesis.html">NEMESIS ERC Grant Team</a>, Bocconi University <br> 🔎 Network Science, Quantitative Criminology, LLM Applications <br> Supervisors: <a href="https://danieledurante.github.io/web/"> Daniele Durante</a>, <a href="https://faculty.unibocconi.eu/omirospapaspiliopoulos/"> Omiros Papaspiliopoulos</a></div>
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/bainsa-logo.png" alt="Bocconi Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>Vice President @ Bocconi AI & Neuroscience Student Association (BAINSA)</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ September 2023 - Septmember 2024 <br> 🏠 Milan, Italy <br> 🦾 Supervised <a href="https://bainsa.xyz/category/research-division/mlhist/">research activities</a> <br> 🔗 Managed partnerships with <a href="https://bendingspoons.com/">Bending Spoons</a>, <a href="https://www.vedrai.com/en">Vedrai</a>, <a href="https://instituteuropia.eu/">EuropIA Institute</a> & more <br> 🎯 Grew research division through highly competitve selection (acceptance rate < 20%)</div>
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/bocconi-logo.png" alt="Bocconi Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>Research Intern @ Bocconi Institute for Data Science and Analytics (BIDSA)</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ January 2023 - December 2024 <br> 🏠 Milan, Italy <br>📌 One of only five Undergraduate Research Interns in the <a href="https://bayeslab.unibocconi.eu/people/students-and-postdocs?_gl=1*xcu1r9*_up*MQ..*_ga*MzkwNzc3NTYzLjE3NTA3MDkyNTc.*_ga_Y2D594B3DP*czE3NTA3MDkyNTckbzEkZzAkdDE3NTA3MDkyNTckajYwJGwwJGgw">Bayesian Learning Lab</a> <br> 🔎 Network Science (under Omiros Papaspiliopoulos & Daniele Durante): Proposed novel techniques for construction and analysis of international drug trafficking networks <br> 🔎 Online Optimization (under Andrea Celli & Marek Elias): investigated the performance of online learning algorithms for problems such as the "secretary problem", combinatorial bandits, and metrical task systems. <br> 📚 Taught a Data Science Lab with over 70 students during the Bocconi Summer School 2023 & 2024.
+	<section class="section" id="education">
+		<h2>Education and awards</h2>
+		<div>
+			<article class="item">
+				<h3>MSc in Artificial Intelligence, Bocconi University</h3>
+				<div class="meta">Milan, Sep 2024 to Jul 2026, 110/110 cum laude</div>
+				<p>Thesis: Learning-Augmented Algorithms for Online Optimization under Limited Information, advised by Marek Eliáš. Full-tuition Graduate Merit Award.</p>
+			</article>
+			<article class="item">
+				<h3>BSc in Computer Science and Economics, Bocconi University</h3>
+				<div class="meta">Milan, Sep 2021 to Jul 2024, 110/110 cum laude</div>
+				<p>Full-tuition Excellence Award in 2023 and 2024, given to the top 15 of 2,500+ students by GPA.</p>
+			</article>
+		</div>
+	</section>
 
-										</div>
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/orange-logo.png" alt="Orange Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>ERP Development & Database Systems Summer Intern @ Orange</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ June - August 2022 <br> 🏠 Bucharest, Romania <br> 💼 Data, AI & Enterprise Solutions<br>💻 SQL, PL/SQL, Oracle Database <br> 🎯 Implemented data pipelines to gather, organise, and process terabytes of financial and user data. Created reports and
-											optimized SQL queries that led to a decrease in execution time of 30% to 50% <br> Manager: <a href="https://www.linkedin.com/in/dragos-calin-6a35a510/">Dragos Calin</a></div>
-									</div>
-									<header class="major">
-										<h3>
-											<a id="about-details"></a>
-											Education
-										</h3>
-									</header>
-									<div class="features-vertical">
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/bocconi-logo.png" alt="Bocconi Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>MSc in Artificial Intelligence @ Bocconi</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ 2024 - 2026 <br> 🏠 Milan, Italy <br> 🏆 Graduate Merit Award (full scholarship ~ 36,000€) <br> 🎓 GPA: 29.83/30 <br> 📚 Relevant Coursework: Deep Learning & Reinforcement Learning, NLP, Computer Vision, Information Theory, Optimization, Software Engineering </div>
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/bocconi-logo.png" alt="Bocconi Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>BSc in Economics, Management & Computer Science @ Bocconi</h3>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ 2021 - 2024 <br> 🏠 Milan, Italy <br> 🏆 2 x Excellence Award (~ 30,000€) - top 15 / 1000 students based on GPA <br> 🎓 GPA: 30.27/30 (110 Cum Laude) <br> 📚 Relevant Coursework: Advanced Statistical Methods, Machine Learning, Computer Programming, Real & Fourier Analysis, Linear Algebra, Data Structures & Algorithms, Theoretical Computer Science, Big Data & Databases, Econometrics, Game Theory & Mechanism Design.
-											</div>
-									</div>
-									<header class="major">
-										<h3>Publications</h3>
-									</header>
-									<div class="features-vertical">
-										<article class="about-entry">
-											<button class="about-logo-link" type="button"><img src="images/ICML-logo.png" alt="Bocconi Logo" class="about-logo-img" /></button>
-											<div class="content">
-												<h3>Learning-Augmented Algorithms for MTS with Bandit Access to Multiple Predictors</h3>
-												<h4>with <a href="https://elias.ba30.eu/"> Marek Elias @ <a href="https://icml.cc/Conferences/2025">ICML 2025</a> </h4>
-											</div>
-										</article>
-										<div class="about-extra" style="display:none;">🗓️ May, 2025 <br> <i>Proceedings of the Forty-Second International Machine Learning Conference</i>, 2025.<br> 📝 <a href="https://arxiv.org/abs/2506.05479">Preprint</a> <br> 🎤 <a href="https://icml.cc/virtual/2025/poster/44771">Poster, Slides & Presentation</a></div>
-									</div>
-									<header class="major">
-										<h3>Skills</h3>
-									</header>
-									<ul>
-										<li>👨🏼‍💻 Programming languages: Python (PyTorch, scikit-learn, pandas, networkx, etc.), Kotlin, C, SQL, R, Shell </li>
-										<li>🛠️ Tools: AWS (EC2, Lambda, S3, DynamoDB, etc.), Git, Jupyter</li>
-										<li>💻 Sofware development: CI/CD, Cloud, Agile</li>
-										<li>🤖 Gen AI: Agents, MCP</li>
-									</ul>
-								</section>
-
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Updates 🎉🎉🎉</h2>
-									</header>
-									<ul>
-										<li>📦 June 2025: Started Software Dev Engineer internship @ Amazon (Luxembourg) </li>
-										<li>📰 May 2025: First (1st author) paper accepted at ICML 2025 </li>
-										<li>🎓 September 2024: Started MSc in Artificial Intelligence @ Bocconi University (full merit scholarship) </li>
-										<li>🎓 July 2024: Graduated BSc in Economics, Management & Computer Science @ Bocconi University (110 Cum Laude/110)</li>
-										<li>🏆 October 2022 & 2023: Received Excellence Award (top 15 GPA) for BSc studies</li>
-									</ul>
-								</section>
-
-						</div>
-					</div>
-
-				<section>
-					
-				</section>
-
-				<!-- Sidebar -->
-					<div id="sidebar-placeholder">
-						<!-- Sidebar will be loaded here -->
-					</div>
-
+	<section class="section" id="projects">
+		<h2>Selected projects</h2>
+		<div>
+			<div class="projects">
+				<article>
+					<img src="images/site/drug-network.jpg" width="800" height="742" loading="lazy" alt="Network of countries linked by estimated drug flows">
+					<h3><a href="docs/bachelor_thesis.pdf">Network analysis of international drug flows</a></h3>
+					<p>A numerically stable method for estimating trafficking flows from seizure data, applied to cocaine from 2006 to 2017.</p>
+					<p class="meta">Bachelor thesis, supervised by Omiros Papaspiliopoulos and Daniele Durante</p>
+				</article>
+				<article>
+					<img class="whole" src="images/site/gen-z.jpg" width="800" height="434" loading="lazy" alt="Diagram of checks for slang, sentiment and meaning">
+					<h3><a href="https://github.com/MateiCosa/gen-z-nlp">Adapting LLMs to Gen Z slang</a></h3>
+					<p>A dataset of 5,002 text pairs, a fine-tuned Mistral-7B for style transfer, and a benchmark to score it. <a href="docs/genz_report.pdf">Report</a></p>
+					<p class="meta">With Florian Ranbir Vaid Daefler, Emilija Milanovic, Kassym Mukhanbetiyar and Changchen Yu</p>
+				</article>
+				<article>
+					<img src="images/site/backgammon.jpg" width="800" height="686" loading="lazy" alt="Backgammon board from the game interface">
+					<h3><a href="https://github.com/MateiCosa/backgammon-ai">Backgammon AI</a></h3>
+					<p>A deep reinforcement learning agent inspired by TD-Gammon, with a graphical interface to play against it.</p>
+					<p class="meta">With Kassym Mukhanbetiyar</p>
+				</article>
 			</div>
+			<p class="more"><a href="https://github.com/MateiCosa?tab=repositories">More on GitHub</a></p>
+		</div>
+	</section>
+</main>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-			<script src="assets/js/sidebar-loader.js"></script>
-			<script src="assets/js/menu-toggle.js"></script>
-			<script>
-			document.querySelectorAll('.about-logo-link').forEach(function(btn) {
-			  btn.addEventListener('click', function(e) {
-				var entry = btn.closest('.about-entry');
-				var extra = entry.nextElementSibling;
-				if (extra && extra.classList.contains('about-extra')) {
-				  extra.style.display = (extra.style.display === 'none' || extra.style.display === '') ? 'block' : 'none';
-				}
-			  });
-			});
-			</script>
+<footer>© 2026 Matei Gabriel Cosa. Updated December 2026.</footer>
 
-	</body>
+<script>
+{
+	const root = document.documentElement, btn = document.getElementById('theme');
+	const system = matchMedia('(prefers-color-scheme: dark)');
+	const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : system.matches;
+	const label = () => { btn.textContent = isDark() ? 'Light mode' : 'Dark mode'; };
+	btn.onclick = () => {
+		root.dataset.theme = isDark() ? 'light' : 'dark';
+		try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+		label();
+	};
+	system.addEventListener('change', label);
+	btn.hidden = false;
+	label();
+}
+</script>
+</body>
 </html>
